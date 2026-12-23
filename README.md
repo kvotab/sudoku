@@ -4,8 +4,9 @@ Sudoku for computer, iPad and iPhone: 70,000 puzzles in seven levels from
 beginner to extreme, three daily puzzles and those of every day before, hints
 in four steps that teach the technique behind each move, lessons and training
 for the techniques, a solver that solves any valid puzzle and explains every
-step, puzzles read from a photo or the camera, your times and games, and play
-without a connection.
+step, puzzles read from a photo or the camera, a puzzle or a game as it stands
+handed on by a link or a QR code, your times and games, and play without a
+connection.
 
 **On the web:** <https://kvotab.se/sudoku.html>
 
